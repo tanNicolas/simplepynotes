@@ -350,8 +350,12 @@ def init_db(conn: sqlite3.Connection):
     conn.commit()
 
 
-if __name__ == "__main__":
+def main():
     with sqlite3.connect(DB_PATH) as conn:
         init_db(conn)
         app = MainApp(conn)
         app.mainloop()
+
+
+if __name__ == "__main__":
+    main()
