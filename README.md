@@ -1,12 +1,12 @@
-### SimplePyNotes
+# CS50P: SimplePyNotes
 
-As the title suggests this project consists of a really simple (and maybe a bit too basic) **Desktop Note taking app** using Python's standard library, no third party libraries needed. Note taking apps are basically **CRUD** (Create, Read, Update, Delete) apps and considered to be foundational for devs.
+As the title suggests this project consists of a really simple (and maybe a bit too basic) **Desktop Note taking app** using Python's standard library, no third party libraries needed (just pytest for obvious purposes). Note taking apps are basically **CRUD** (Create, Read, Update, Delete) apps and considered to be foundational for devs.
 
 Since I wanted to avoid using third party libraries the choice was really easy. On the GUI or frontend side I had to use **Tkinter**. It's pretty straightforward and there are tons of tutorials online. I'd say the most important concepts are widgets, how widgets are laid out in the screen, event driven programming and how to bind events to functions.
 
 ---
 
-### Overview
+## Overview
 
 Every Tkinter app begins with a **Root window** (`tk.Tk()`). Every other element (buttons, labels, frames) is a child of that root or another widget.
 
@@ -33,6 +33,8 @@ In the same way, an `EditableNote` is composed from top to bottom, left to right
 ### Backend and Architecture
 
 As for the backend I could have used just a text file but preferred to leverage the knowledge in SQL so **sqlite3** was the choice.
+
+The whole app is in just 1 file (`project.py`) as it's indeed really simple.
 
 The first version I wrote was just functions although it was working, the readability was really poor. I then re-wrote it using **OOP** for clarity. The bad thing was that this choice went against this requirement *"Your 3 required custom functions other than main must also be in project.py and defined at the same indentation level as main (i.e., not nested under any classes or functions)."* That's why I had to separate some database functions from the tkinter classes and those same where the ones that I made tests of using in-memory databases.
 
