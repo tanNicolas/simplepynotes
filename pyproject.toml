@@ -1,0 +1,9 @@
+[project]
+name = "simplepynotes"
+version = "0.1.0"
+description = "CS50P Simple Python Desktop Note Taking App"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=9.0.2",
+]
