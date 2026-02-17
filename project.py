@@ -17,6 +17,7 @@ COLORS = [
     "#aaaaaa",
 ]
 DB_PATH = "db/simplepynotes.db"
+ICO_PATH = r"assets/32x32.png"
 
 
 @dataclass
@@ -72,9 +73,8 @@ class MainApp(tk.Tk):
         self.conn = conn
         self.geometry("400x800")
         self.title("")
-        self.icon = tk.PhotoImage(file=r"assets/32x32.png")
+        self.icon = tk.PhotoImage(file=ICO_PATH)
         self.iconphoto(False, self.icon)
-        # self.image = ImageTk.PhotoImage(Image.open(r"32x32.png"))
         self.new_note_button = tk.Button(
             master=self,
             text="+",
@@ -165,7 +165,7 @@ class EditableNote(tk.Toplevel):
         master.opened_notes_ids.append(note_id)
         self.title(f"Note {note_id}")
         self.geometry("400x545")
-        icon = tk.PhotoImage(file="assets/32x32.png")
+        icon = tk.PhotoImage(file=ICO_PATH)
         self.iconphoto(False, icon, icon)
         self.frame_color_picker = tk.Frame(self, height=1, width=50)
         self.frame_color_picker.pack(expand=0, fill=tk.X)
