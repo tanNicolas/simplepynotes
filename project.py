@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from datetime import datetime
 from functools import partial
 from tkinter import ttk
+from pathlib import Path
 
 FONT_MAIN = ("Ubuntu", 19, "bold")
 FONT_NOTES_PREVIEW = ("Ubuntu", 12)
@@ -16,8 +17,8 @@ COLORS = [
     "#5ac0e7",
     "#aaaaaa",
 ]
-DB_PATH = "db/simplepynotes.db"
-ICO_PATH = r"assets/32x32.png"
+DB_PATH = Path("db/simplepynotes.db")
+ICO_PATH = Path(r"assets/32x32.png")
 
 
 @dataclass
@@ -155,7 +156,7 @@ class MainApp(tk.Tk):
         self.display_notes_previews(notes)
 
     def on_search_focus(self, _event: tk.Event):
-        self.searchbox.delete(0, "end")
+        self.searchbox.delete(0, tk.END)
 
 
 class EditableNote(tk.Toplevel):
