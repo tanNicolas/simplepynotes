@@ -18,7 +18,7 @@ COLORS = [
     "#aaaaaa",
 ]
 DB_PATH = Path("db/simplepynotes.db")
-ICO_PATH = Path(r"assets/32x32.png")
+ICO_PATH = Path("assets/32x32.png")
 
 
 @dataclass

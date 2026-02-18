@@ -5,6 +5,7 @@ As the title suggests this project consists of a really simple (and maybe a bit 
 Since I wanted to avoid using third party libraries the choice was really easy. On the GUI or frontend side I had to use **Tkinter**. It's pretty straightforward and there are tons of tutorials online. I'd say the most important concepts are widgets, how widgets are laid out in the screen, event driven programming and how to bind events to functions.
 
 ---
+![simplepynotes](/assets/simplepynotes.png)
 
 ## Overview
 
