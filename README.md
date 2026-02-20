@@ -1,10 +1,9 @@
 # CS50P: SimplePyNotes
 
-As the title suggests this project consists of a really simple (and maybe a bit too basic) **Desktop Note taking app** using Python's standard library, no third party libraries needed (just pytest for obvious purposes). Note taking apps are basically **CRUD** (Create, Read, Update, Delete) apps and considered to be foundational for devs.
+As the title suggests this is my [CS50P final project](https://cs50.harvard.edu/python/project/) and consists of a really simple (and maybe a bit too basic) **Desktop Note taking app** using Python's standard library, no third party libraries needed (just pytest for obvious purposes). Note taking apps are basically **CRUD** (Create, Read, Update, Delete) apps and considered to be foundational for devs.
 
 Since I wanted to avoid using third party libraries the choice was really easy. On the GUI or frontend side I had to use **Tkinter**. It's pretty straightforward and there are tons of tutorials online. I'd say the most important concepts are widgets, how widgets are laid out in the screen, event driven programming and how to bind events to functions.
 
----
 ![simplepynotes](/assets/simplepynotes.png)
 
 ## Overview
@@ -50,3 +49,5 @@ GUIs are harder than I initially thought even considering how simple this app is
 3. **Function Execution:** Finally, something I never used before was `partial` from the `functools` module when assigning a buttons command to a function that requires arguments, without calling the function or delaying its execution.
 
 ---
+
+### Video Demo <https://youtu.be/1WLsaksW27k>
