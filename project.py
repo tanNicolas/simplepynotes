@@ -165,11 +165,13 @@ class EditableNote(tk.Toplevel):
         super().__init__(master)
         master.opened_notes_ids.append(note_id)
         self.title(f"Note {note_id}")
-        self.geometry("400x545")
+        self.geometry("400x530")
         icon = tk.PhotoImage(file=ICO_PATH)
         self.iconphoto(False, icon, icon)
         self.frame_color_picker = tk.Frame(self, height=1, width=50)
-        self.frame_color_picker.pack(expand=0, fill=tk.X)
+        self.frame_color_picker.pack(side=tk.TOP, fill=tk.X)
+        self.frame_bottom = tk.Frame(self, height=50, width=50)
+        self.frame_bottom.pack(side=tk.BOTTOM, fill=tk.X)
         self.frame_text = tk.Frame(self, height=50, width=50)
         self.frame_text.pack(expand=1, fill=tk.BOTH)
         note = select_note_by_id(master.conn, note_id)
@@ -207,8 +209,6 @@ class EditableNote(tk.Toplevel):
             activebackground="#28A745",
         )
         self.save_button.pack(side=tk.RIGHT, anchor=tk.NE)
-        self.frame_bottom = tk.Frame(self, height=50, width=50)
-        self.frame_bottom.pack(expand=0, fill=tk.BOTH)
         self.delete_button = tk.Button(
             self.frame_bottom,
             height=1,
